@@ -11,7 +11,7 @@
 
 </div>
 
-**Private Intelligence for CPA firms.**
+**The private intelligence for CPA firms.**
 
 DHAS is one private source of knowledge for a CPA firm. It works inside the firm's own systems, carries out complex work through governed agentic processes, and keeps what the firm learns, so experience stays when people move on.
 
