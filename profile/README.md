@@ -21,7 +21,7 @@ DHAS is one private source of knowledge for a CPA firm. It works inside the firm
 
 ### Three principles, held together
 
-| | |
+| Principle | What it means |
 | --- | --- |
 | **Private Intelligence** | As capable as the best AI, and contained within the firm. Files are read where they already live, and no copy is kept. |
 | **Agentic Processes for complex work** | Governed agents carry out the slow, multi-step work, guided by the firm's own rules and templates. Where a rule or document is missing, the process stops and asks. |
