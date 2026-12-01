@@ -1,0 +1,19 @@
+profile/README.md
+  s_e23fb00643959a::t_d8163834285f39 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c1e9f37984f575b273a1bf6269fabb599faefebb",
+  "prompts": {},
+  "sessions": {
+    "s_e23fb00643959a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7d3bb7e5-25fe-4d54-b98c-5f5aa64d906c",
+        "model": "unknown"
+      },
+      "human_author": "Ljrr3045 <ljrr3045@gmail.com>"
+    }
+  }
+}
